@@ -17,7 +17,7 @@
     "bcryptjs": "^2.4.3",
     "formik": "^2.4.6",
     "gsap": "^3.15.0",
-    "mongoose": "^8.24.15",
+    "mongoose": "^9.13.6",
     "next": "^16.5.3",
     "next-auth": "^4.24.11",
     "postcss": "^8.5.23",
