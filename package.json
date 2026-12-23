@@ -38,8 +38,8 @@
     "@types/react-dom": "^19",
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.4.0",
-    "tailwindcss": "^4.3.5",
-    "typescript": "^5"
+    "tailwindcss": "^4.1.11",
+    "typescript": "^7"
   },
   "overrides": {
     "@typescript-eslint/typescript-estree": {
