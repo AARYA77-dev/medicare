@@ -107,7 +107,7 @@ const MedicinesModel = new mongoose.Schema({
     schedule: [ScheduleEntryModel]
 }, { timestamps: true });
 
-MedicinesModel.pre('validate', function (next) {
+MedicinesModel.pre('validate', function () {
     if (this.schedule_type === 'weekly') {
         if (!this.weekly_default_dose || String(this.weekly_default_dose).trim() === '') {
             this.invalidate('weekly_default_dose', 'Default daily dose is required for weekly schedule');
@@ -125,7 +125,6 @@ MedicinesModel.pre('validate', function (next) {
             this.invalidate('dosage_pattern', 'Alternating schedule requires at least 2 cycle doses');
         }
     }
-    next();
 });
 
 export const MedicineSchema = mongoose.models.medicare || mongoose.model("medicare", MedicinesModel);

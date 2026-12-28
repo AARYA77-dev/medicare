@@ -116,7 +116,7 @@ export async function DELETE(request: NextRequest, context: Context) {
       try {
         historyItem = await DoseHistorySchema.create({
           userId: ownerMed.userId,
-          actionBy: token.id,
+          actionBy: String(token.id),
           medicineId: String(ownerMed._id),
           medicineName: ownerMed.medicine_name,
           doseId: String(objectId),

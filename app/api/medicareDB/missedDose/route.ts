@@ -160,7 +160,7 @@ export async function POST(request: NextRequest) {
       const scheduledEntry = medicine.schedule[foundEntryIndex];
       historyItem = await DoseHistorySchema.create({
         userId: medicine.userId,
-        actionBy: token.id,
+        actionBy: String(token.id),
         medicineId: String(medicine._id),
         medicineName: medicine.medicine_name,
         doseId: String(doseId),

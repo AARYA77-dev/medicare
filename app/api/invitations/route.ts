@@ -90,7 +90,7 @@ export async function POST(request: NextRequest) {
   }
 
   const invitation = await InvitationSchema.create({
-    ownerId: token.id,
+    ownerId: String(token.id),
     inviteeEmail: normalizedEmail,
     inviteeId: inviteeUser._id,
     role,
